@@ -1,0 +1,17 @@
+import GameCard from "../components/GameCard";
+import { games} from "../data/games";
+
+function GameListPage(){
+    return (
+        <main>
+            <h1>Steamでプレイ中の人数</h1>
+            <section>
+                {games.map((game) => (
+                    <GameCard key={game.id} game={game} />
+                ))}
+            </section>
+        </main>
+    );
+}
+
+export default GameListPage;
