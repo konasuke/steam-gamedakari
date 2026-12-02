@@ -6,6 +6,7 @@ import type { Game } from "../data/games";
 function GameListPage(){
     const [gameList, setGameList] = useState<Game[]>([]);
     const [errorMessage, setErrorMessage] = useState<string|null>(null);
+    const [isLoading, setIsLoading] = useState(true);
 
     useEffect(() => {
         async function loadGames(){
@@ -20,6 +21,8 @@ function GameListPage(){
             } catch(error) {
                 console.error(error);
                 setErrorMessage(`読み込みに失敗`);
+            } finally {
+                setIsLoading(false);
             }
 
         }
@@ -29,6 +32,7 @@ function GameListPage(){
     return (
         <main>
             <h1>Steamでプレイ中の人数</h1>
+            {isLoading && <p>Now Loading...</p>}
             {errorMessage && <p>{errorMessage}</p>}
             <section className="game-grid">
                 {gameList.map((game) => (
