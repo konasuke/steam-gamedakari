@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sf6",
+    "name": "Street Fighter 6",
+    "currentPlayers": 7955
+  },
+  {
+    "id": "tekken8",
+    "name": "鉄拳8",
+    "currentPlayers": 4589
+  },
+  {
+    "id": "marvels-tokon",
+    "name": "MARVEL Tōkon: Fighting Souls",
+    "currentPlayers": 147
+  },
+  {
+    "id": "ggst",
+    "name": "GUILTY GEAR -STRIVE-",
+    "currentPlayers": 1112
+  }
+]
