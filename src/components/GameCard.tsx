@@ -1,4 +1,5 @@
 import type{ Game }  from "../data/games";
+import "./GameCard.css"
 
 type GameCardProps = {
     game: Game
@@ -7,7 +8,7 @@ type GameCardProps = {
 function GameCard({ game }: GameCardProps) {
 
     return (
-        <article>
+        <article className="game-card">
             <h2>{game.name}</h2>
             <p>{game.currentPlayers.toLocaleString()}人</p>
         </article>
