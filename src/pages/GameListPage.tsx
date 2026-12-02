@@ -3,6 +3,8 @@ import GameCard from "../components/GameCard";
 import './GameListPage.css'
 import type { Game } from "../data/games";
 
+
+
 function GameListPage(){
     const [gameList, setGameList] = useState<Game[]>([]);
     const [errorMessage, setErrorMessage] = useState<string|null>(null);
