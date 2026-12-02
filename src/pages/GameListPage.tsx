@@ -1,13 +1,37 @@
+import { useEffect, useState } from "react";
 import GameCard from "../components/GameCard";
-import { games} from "../data/games";
 import './GameListPage.css'
+import type { Game } from "../data/games";
 
 function GameListPage(){
+    const [gameList, setGameList] = useState<Game[]>([]);
+    const [errorMessage, setErrorMessage] = useState<string|null>(null);
+
+    useEffect(() => {
+        async function loadGames(){
+            try{
+                const response = await fetch(`${import.meta.env.BASE_URL}data/data.json`);
+                if(!response.ok){
+                    throw new Error(`Error: ${response.status}`);
+                }
+
+                const data: Game[] = await response.json();
+                setGameList(data);
+            } catch(error) {
+                console.error(error);
+                setErrorMessage(`読み込みに失敗`);
+            }
+
+        }
+        loadGames();
+    }, []);
+
     return (
         <main>
             <h1>Steamでプレイ中の人数</h1>
+            {errorMessage && <p>{errorMessage}</p>}
             <section className="game-grid">
-                {games.map((game) => (
+                {gameList.map((game) => (
                     <GameCard key={game.id} game={game} />
                 ))}
             </section>
