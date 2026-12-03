@@ -32,10 +32,10 @@ function GameListPage() {
 
   return (
     <main>
-      <h1>
-        Steamでプレイ中の人数
-        {updatedAt && `（更新日時：${new Date(updatedAt).toLocaleString('ja-JP')}）`}
-      </h1>
+      <h1>げーむだかり</h1>
+      <h2>Steamでプレイ中の人数</h2>
+      <p>{updatedAt && `（更新日時：${new Date(updatedAt).toLocaleString('ja-JP')}）`}</p>
+      
       {isLoading && <p>Now Loading...</p>}
       {errorMessage && <p>{errorMessage}</p>}
       <section className="game-grid">
