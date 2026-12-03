@@ -1,20 +1,11 @@
 import { fetchStoreGameInfo } from './fetch-game-info.ts';
 import { fetchCurrentPlayers } from './fetch-player-counts.ts';
-import type {StoreGameInfo} from './fetch-game-info.ts';
 import { writeFile } from 'node:fs/promises';
 import { targetGames } from './games.ts';
+import type {StoreGameInfo} from './fetch-game-info.ts';
+import type { Game, SiteData} from '../src/types/site-data.ts';
 
-type SiteData = {
-    updatedAt: string,
-    games: Game[]
-}
 
-type Game = {
-    appId: number
-    name: string
-    currentPlayers: number
-    imageUrl: string
-}
 
 async function buildData(){
 
