@@ -8,15 +8,19 @@ import type { Game, SiteData } from '../src/types/site-data.ts';
 async function buildData() {
   const results: Game[] = [];
   for (const game of targetGames) {
-    const info: StoreGameInfo = await fetchStoreGameInfo(game.appId);
-    const currentPlayers = await fetchCurrentPlayers(game.appId);
+    try {
+      const info: StoreGameInfo = await fetchStoreGameInfo(game.appId);
+      const currentPlayers = await fetchCurrentPlayers(game.appId);
 
-    results.push({
-      appId: game.appId,
-      name: info.name,
-      currentPlayers: currentPlayers,
-      imageUrl: info.imageUrl,
-    });
+      results.push({
+        appId: game.appId,
+        name: info.name,
+        currentPlayers: currentPlayers,
+        imageUrl: info.imageUrl,
+      });
+    } catch (e) {
+      console.log(`appId: ${game.appId}, id: ${game.id} | ${e}`);
+    }
   }
 
   const siteData: SiteData = {
@@ -24,7 +28,6 @@ async function buildData() {
     games: results,
   };
   const json = JSON.stringify(siteData, null, 2);
-  console.log(json);
 
   await writeFile('public/data/data.json', json, 'utf8');
   console.log(`ファイルの保存が完了`);
