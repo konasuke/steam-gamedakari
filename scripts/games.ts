@@ -16,4 +16,15 @@ export const targetGames: TargetGame[] = [
   { appId: 1372280, id: 'melty-blood-type-lumina' }, // MELTY BLOOD: TYPE LUMINA
   { appId: 4113000, id: 'melty-blood-twi-lumina' }, // MELTY BLOOD: TWI-LUMINA
   { appId: 1602010, id: 'p4u2' }, // P4U2
+  { appId: 245170, id: 'skullgirls' }, // スカルガールズ
+  { appId: 1498570, id: 'kof15' }, // KOF XV
+  { appId: 3112260, id: 'vf5-revo' }, // VF5 R.E.V.O.
+  { appId: 4144680, id: 'doa6-last-round' }, // DOA6 Last Round
+  { appId: 544750, id: 'sc6' }, // ソウルキャリバーVI
+  { appId: 1216060, id: 'dnf-duel' }, // DNF Duel
+  { appId: 1342260, id: 'samurai-spirits' }, // SAMURAI SPIRITS
+  { appId: 577940, id: 'killer-instinct' }, // Killer Instinct
+  { appId: 357190, id: 'umvc3' }, // UMVC3
+  { appId: 1685750, id: 'capcom-fighting-collection' }, // カプコン ファイティング コレクション
+  { appId: 2400430, id: 'capcom-fighting-collection2' }, // カプコン ファイティング コレクション2
 ];
