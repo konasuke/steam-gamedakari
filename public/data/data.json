@@ -1,29 +1,71 @@
 {
-  "updatedAt": "2026-12-03T14:39:44.537Z",
+  "updatedAt": "2026-12-03T16:06:45.818Z",
   "games": [
     {
       "appId": 1364780,
       "name": "Street Fighter 6",
-      "currentPlayers": 26907,
+      "currentPlayers": 18474,
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/68211efdd07a0e530070fe5a620cc8cab54cb17b/library_600x900.jpg?t=1796270712"
     },
     {
       "appId": 1778820,
       "name": "鉄拳8",
-      "currentPlayers": 5540,
+      "currentPlayers": 5227,
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/library_600x900.jpg?t=1794438159"
     },
     {
       "appId": 3787240,
       "name": "MARVEL Tōkon: Fighting Souls",
-      "currentPlayers": 123,
+      "currentPlayers": 124,
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/1afd2601e56e4714995a4f08743ac8e4fe39334b/library_capsule.jpg?t=1795050358"
     },
     {
       "appId": 1384160,
       "name": "GUILTY GEAR -STRIVE-",
-      "currentPlayers": 1528,
+      "currentPlayers": 1246,
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/62dee2877ec4c14948137c642bc591223900d79b/library_capsule.jpg?t=1788400087"
+    },
+    {
+      "appId": 2492040,
+      "name": "餓狼伝説 City of the Wolves",
+      "currentPlayers": 581,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492040/62dd65a4e88803ef3a720aa444767affcd7eadac/library_capsule.jpg?t=1796175627"
+    },
+    {
+      "appId": 2157560,
+      "name": "Granblue Fantasy Versus: Rising",
+      "currentPlayers": 212,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2157560/library_600x900.jpg?t=1793590022"
+    },
+    {
+      "appId": 678950,
+      "name": "ドラゴンボール ファイターズ",
+      "currentPlayers": 387,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/library_600x900.jpg?t=1776898545"
+    },
+    {
+      "appId": 2076010,
+      "name": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+      "currentPlayers": 178,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076010/library_600x900.jpg?t=1789522028"
+    },
+    {
+      "appId": 586140,
+      "name": "BlazBlue Centralfiction",
+      "currentPlayers": 294,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586140/library_600x900.jpg?t=1788400289"
+    },
+    {
+      "appId": 1372280,
+      "name": "MELTY BLOOD: TYPE LUMINA",
+      "currentPlayers": 75,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/d1d9addae5b88a4023bf7bf55b2fce478b84567a/library_600x900.jpg?t=1795762576"
+    },
+    {
+      "appId": 1602010,
+      "name": "ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド",
+      "currentPlayers": 65,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602010/library_600x900_japanese.jpg?t=1763530579"
     }
   ]
 }
