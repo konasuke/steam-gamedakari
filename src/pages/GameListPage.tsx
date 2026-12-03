@@ -1,9 +1,7 @@
-import { useEffect, useState } from "react";
-import GameCard from "../components/GameCard";
-import './GameListPage.css'
-import type { Game, SiteData } from "../types/site-data";
-
-
+import { useEffect, useState } from 'react';
+import GameCard from '../components/GameCard';
+import './GameListPage.css';
+import type { Game, SiteData } from '../types/site-data';
 
 function GameListPage() {
   const [gameList, setGameList] = useState<Game[]>([]);
@@ -26,7 +24,6 @@ function GameListPage() {
       } finally {
         setIsLoading(false);
       }
-
     }
     loadGames();
   }, []);

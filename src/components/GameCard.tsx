@@ -1,12 +1,11 @@
-import type { Game } from "../types/site-data";
-import "./GameCard.css"
+import type { Game } from '../types/site-data';
+import './GameCard.css';
 
 type GameCardProps = {
-  game: Game
-}
+  game: Game;
+};
 
 function GameCard({ game }: GameCardProps) {
-
   return (
     <article className="game-card">
       <h2>{game.name}</h2>

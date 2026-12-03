@@ -1,7 +1,7 @@
-import GameListPage from "./pages/GameListPage";
+import GameListPage from './pages/GameListPage';
 
-function App(){
-  return <GameListPage />
+function App() {
+  return <GameListPage />;
 }
 
 export default App;
