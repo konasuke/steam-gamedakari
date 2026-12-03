@@ -12,5 +12,11 @@ body {
 
 #root {
   min-height: 100vh;
-  padding: 32px;
+  padding: 8px 32px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 4px 2px;
 }

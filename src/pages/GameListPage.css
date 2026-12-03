@@ -3,3 +3,10 @@
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 16px;
 }
+
+.updated-at {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  margin: 0;
+}

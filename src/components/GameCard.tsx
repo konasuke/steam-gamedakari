@@ -10,7 +10,7 @@ function GameCard({ game }: GameCardProps) {
     <article className="game-card">
       <img alt={game.name} src={game.imageUrl} className="game-card-image" />
       <h3>{game.name}</h3>
-      <p>{game.currentPlayers.toLocaleString()}人</p>
+      <p>同接数：{game.currentPlayers.toLocaleString()}</p>
     </article>
   );
 }
