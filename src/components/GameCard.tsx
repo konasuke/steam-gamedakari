@@ -8,7 +8,8 @@ type GameCardProps = {
 function GameCard({ game }: GameCardProps) {
   return (
     <article className="game-card">
-      <h2>{game.name}</h2>
+      <img alt={game.name} src={game.imageUrl} className='game-card-image' />
+      <h3>{game.name}</h3>
       <p>{game.currentPlayers.toLocaleString()}人</p>
     </article>
   );
