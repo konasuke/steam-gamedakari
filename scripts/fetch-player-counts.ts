@@ -1,14 +1,7 @@
-import { writeFile } from 'node:fs/promises';
-import { games } from './games.ts';
+import { PLAYER_COUNT_API_URL } from './const.ts'
 
-type GameData = {
-    id: string
-    name: string
-    currentPlayers: number
-}
-
-async function fetchCurrentPlayers(appId: number): Promise<number>{
-    const url = new URL('https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/');
+export async function fetchCurrentPlayers(appId: number): Promise<number>{
+    const url = new URL(PLAYER_COUNT_API_URL);
     url.searchParams.set('appid', String(appId));
 
     const response = await fetch(url);
@@ -28,14 +21,3 @@ async function fetchCurrentPlayers(appId: number): Promise<number>{
 
     return data.response.player_count;
 }
-
-const results: GameData[] = [];
-for (const game of games){
-    const count = await fetchCurrentPlayers(game.appId);
-    results.push({id: game.id, name: game.name, currentPlayers: count});
-}
-const json = JSON.stringify(results, null, 2);
-console.log(json);
-
-await writeFile('public/data/data.json', json, 'utf8');
-console.log(`ファイルの保存が完了`);
