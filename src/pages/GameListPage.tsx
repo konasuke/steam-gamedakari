@@ -4,6 +4,7 @@ import './GameListPage.css';
 import type { Game, SiteData } from '../types/site-data';
 
 function GameListPage() {
+  const [updatedAt, setUpdatedAt] = useState<string>('');
   const [gameList, setGameList] = useState<Game[]>([]);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(true);
@@ -17,6 +18,7 @@ function GameListPage() {
         }
 
         const data: SiteData = await response.json();
+        setUpdatedAt(data.updatedAt);
         setGameList(data.games);
       } catch (error) {
         console.error(error);
@@ -30,7 +32,10 @@ function GameListPage() {
 
   return (
     <main>
-      <h1>Steamでプレイ中の人数</h1>
+      <h1>
+        Steamでプレイ中の人数
+        {updatedAt && `（更新日時：${new Date(updatedAt).toLocaleString('ja-JP')}）`}
+      </h1>
       {isLoading && <p>Now Loading...</p>}
       {errorMessage && <p>{errorMessage}</p>}
       <section className="game-grid">
