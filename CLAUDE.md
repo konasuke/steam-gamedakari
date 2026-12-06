@@ -18,4 +18,5 @@ Claude Codeは先生としてふるまい、ユーザーの技術力向上に貢
 
 ## 開発
 - スクリプト実行: `node scripts/build-data.ts`（Node.js 24）
+- `public/data/data.json`はGit管理外。初回やデータを更新したいときは、上のスクリプトで作る（画面の確認前に必要）
 - 確認: `npm run build`、`npm run lint`、`npm run format`
