@@ -29,7 +29,7 @@ async function buildData() {
   };
   const json = JSON.stringify(siteData, null, 2);
 
-  await mkdir('public/data', {recursive: true});
+  await mkdir('public/data', { recursive: true });
   await writeFile('public/data/data.json', json, 'utf8');
   console.log(`ファイルの保存が完了`);
 }
