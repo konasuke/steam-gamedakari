@@ -15,7 +15,9 @@ function GameListPage() {
   useEffect(() => {
     async function loadGames() {
       try {
-        const response = await fetch(`${import.meta.env.BASE_URL}data/data.json`);
+        const response = await fetch(`${import.meta.env.BASE_URL}data/data.json`, {
+          cache: 'no-store',
+        });
         if (!response.ok) {
           throw new Error(`Error: ${response.status}`);
         }
