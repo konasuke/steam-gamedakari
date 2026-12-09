@@ -9,3 +9,10 @@
   aspect-ratio: 2/3;
   object-fit: cover;
 }
+
+.sale-badge {
+  display: inline-block;
+  background-color: #4c6b22;
+  color: #beee11;
+  padding: 0px 10px;
+}
