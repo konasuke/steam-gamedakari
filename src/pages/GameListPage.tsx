@@ -52,20 +52,22 @@ function GameListPage() {
       </p>
       {isLoading && <p>Now Loading...</p>}
       {errorMessage && <p>{errorMessage}</p>}
-      <label className="sort-label">
-        Sort:{' '}
-        <select
-          className="sort-select"
-          value={sortOrder}
-          onChange={(event) => {
-            setSortOrder(event.target.value as SortOrder);
-          }}
-        >
-          <option value="players-desc">多い順</option>
-          <option value="players-asc">少ない順</option>
-          <option value="name">名前順</option>
-        </select>
-      </label>
+      <div className="sort-area">
+        <label>
+          Sort:{' '}
+          <select
+            className="sort-select"
+            value={sortOrder}
+            onChange={(event) => {
+              setSortOrder(event.target.value as SortOrder);
+            }}
+          >
+            <option value="players-desc">同接数: 降順</option>
+            <option value="players-asc">同接数: 昇順</option>
+            <option value="name">名前順</option>
+          </select>
+        </label>
+      </div>
       <section className="game-grid">
         {sortedGameList.map((game) => (
           <GameCard key={game.appId} game={game} />

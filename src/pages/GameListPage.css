@@ -11,9 +11,9 @@
   margin: 0;
 }
 
-.sort-label {
-  display: block;
+.sort-area {
   margin-bottom: 16px;
+  margin-top: 10px;
 }
 
 .sort-select {
