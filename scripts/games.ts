@@ -25,6 +25,7 @@ export const targetGames: TargetGame[] = [
   { appId: 1342260, id: 'samurai-spirits' }, // SAMURAI SPIRITS
   { appId: 577940, id: 'killer-instinct' }, // Killer Instinct
   { appId: 357190, id: 'umvc3' }, // UMVC3
+  { appId: 493840, id: 'mvci' }, // Marvel vs. Capcom: Infinite
   { appId: 1685750, id: 'capcom-fighting-collection' }, // カプコン ファイティング コレクション
   { appId: 2400430, id: 'capcom-fighting-collection2' }, // カプコン ファイティング コレクション2
 ];
