@@ -3,6 +3,8 @@ export type Game = {
   name: string;
   currentPlayers: number;
   imageUrl: string;
+  finalPrice: number;
+  discountPct: number;
 };
 
 export type SiteData = {

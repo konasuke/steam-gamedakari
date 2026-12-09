@@ -17,6 +17,8 @@ async function buildData() {
         name: info.name,
         currentPlayers: currentPlayers,
         imageUrl: info.imageUrl,
+        finalPrice: info.finalPrice,
+        discountPct: info.discountPct,
       });
     } catch (e) {
       console.log(`appId: ${game.appId}, id: ${game.id} | ${e}`);
