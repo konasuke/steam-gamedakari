@@ -31,4 +31,5 @@ export const targetGames: TargetGame[] = [
   { appId: 1685750, id: 'capcom-fighting-collection' }, // カプコン ファイティング コレクション
   { appId: 2400430, id: 'capcom-fighting-collection2' }, // カプコン ファイティング コレクション2
   { appId: 586200, id: 'sf30th-collection' }, // Street Fighter 30th Anniversary Collection
+  { appId: 1372110, id: 'jojo-asb-r' }, // ジョジョASBR
 ];
