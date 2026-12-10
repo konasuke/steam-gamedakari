@@ -38,12 +38,14 @@ export async function fetchStoreGameInfo(appId: number): Promise<StoreGameInfo> 
 
   const response = await fetch(url);
   if (!response.ok) {
-    throw new Error(`Steam APIのリクエストに失敗: appId=${appId} status=${response.status}`);
+    throw new Error(
+      `Steam APIのリクエストに失敗: appId=${appId} status=${response.status} url=${url.toString()}`,
+    );
   }
 
   const data: unknown = await response.json();
   if (typeof data !== 'object' || data === null || !('response' in data)) {
-    throw new Error(`応答にresponseがない: appId=${appId}`);
+    throw new Error(`応答にresponseがない: appId=${appId} url=${url.toString()}`);
   }
 
   if (
@@ -52,7 +54,7 @@ export async function fetchStoreGameInfo(appId: number): Promise<StoreGameInfo> 
     !('store_items' in data.response) ||
     !Array.isArray(data.response.store_items)
   ) {
-    throw new Error(`store_itemsが配列ではない: appId=${appId}`);
+    throw new Error(`store_itemsが配列ではない: appId=${appId} url=${url.toString()}`);
   }
 
   const item: unknown = data.response.store_items[0];
@@ -61,15 +63,16 @@ export async function fetchStoreGameInfo(appId: number): Promise<StoreGameInfo> 
     typeof item !== 'object' ||
     item === null ||
     !('assets' in item) ||
-    !('purchase_options' in item) ||
     !('id' in item) ||
     !('name' in item)
   ) {
-    throw new Error(`ゲーム情報にassetsがない: appId=${appId}`);
+    throw new Error(`ゲーム情報の形式が不正: appId=${appId} url=${url.toString()}`);
   }
 
-  // セール情報を取得
-  const purchaseOption = getPriceInfo(item.purchase_options);
+  // セール情報を取得（発売前やストア非掲載のゲームには purchase_options がない）
+  const purchaseOption = getPriceInfo(
+    'purchase_options' in item ? item.purchase_options : undefined,
+  );
 
   // 画像を取得
   const assets: unknown = item.assets;
