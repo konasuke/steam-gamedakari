@@ -5,6 +5,8 @@ type TargetGame = {
 
 export const targetGames: TargetGame[] = [
   { appId: 1364780, id: 'sf6' }, // スト6
+  { appId: 310950, id: 'sf5' }, // スト5
+  { appId: 45760, id: 'usf4' }, // ウル4
   { appId: 1778820, id: 'tekken8' }, // 鉄拳8
   { appId: 3787240, id: 'marvels-tokon' }, // 闘魂
   { appId: 1384160, id: 'ggst' }, // GGST
@@ -28,4 +30,5 @@ export const targetGames: TargetGame[] = [
   { appId: 493840, id: 'mvci' }, // Marvel vs. Capcom: Infinite
   { appId: 1685750, id: 'capcom-fighting-collection' }, // カプコン ファイティング コレクション
   { appId: 2400430, id: 'capcom-fighting-collection2' }, // カプコン ファイティング コレクション2
+  { appId: 586200, id: 'sf30th-collection' }, // Street Fighter 30th Anniversary Collection
 ];
