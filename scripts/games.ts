@@ -13,6 +13,7 @@ export const targetGames: TargetGame[] = [
   { appId: 2492040, id: 'garou-cotw' }, // 餓狼伝説CotW
   { appId: 2157560, id: 'granblue-vsr' }, //グラブルVSR
   { appId: 678950, id: 'dbfz' }, // DBFZ
+  { appId: 1790600, id: 'db-sparking-zero' }, // ドラゴンボール Sparking! ZERO
   { appId: 2076010, id: 'uni2' }, // UNI2
   { appId: 586140, id: 'bbcf' }, // BBCF
   { appId: 1372280, id: 'melty-blood-type-lumina' }, // MELTY BLOOD: TYPE LUMINA
@@ -32,4 +33,5 @@ export const targetGames: TargetGame[] = [
   { appId: 2400430, id: 'capcom-fighting-collection2' }, // カプコン ファイティング コレクション2
   { appId: 586200, id: 'sf30th-collection' }, // Street Fighter 30th Anniversary Collection
   { appId: 1372110, id: 'jojo-asb-r' }, // ジョジョASBR
+  { appId: 4266320, id: 'injustice3' }, // Injustice3
 ];
